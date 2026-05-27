@@ -1,0 +1,6 @@
+{
+  "name": "EmoSync",
+  "description": "An interactive employee emotional tracking system with an employee daily mood voting mini-app and a comprehensive HR analytical dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

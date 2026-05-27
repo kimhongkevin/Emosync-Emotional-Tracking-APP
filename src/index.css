@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Georgia', serif;
+  
+  --color-brand-primary: #5A6355;
+  --color-brand-primary-light: #8A9286;
+  --color-brand-primary-container: #D8E2DC;
+  
+  --color-brand-secondary: #8A9286;
+  --color-brand-secondary-light: #E8EAE6;
+  --color-brand-secondary-dark: #2D332B;
+  
+  --color-brand-accent: #E29578;
+  --color-brand-accent-container: #F5E6E1;
+  
+  --color-brand-error: #BA1A1A;
+  --color-brand-error-light: #E29578;
+  --color-brand-error-container: #FCEEEA;
+  
+  --color-brand-bg: #fdfcf9;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-bg);
+    color: #434840;
+  }
+}
+
+/* Glassmorphism custom classes with Natural Tones hints */
+.glass-card {
+  background: rgba(255, 255, 254, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(90, 99, 85, 0.08); /* sage tint */
+}
+
+.glass-card-dark {
+  background: rgba(45, 51, 43, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.soft-shadow {
+  box-shadow: 0px 8px 24px rgba(45, 51, 43, 0.04);
+}
+
+.inset-pressed {
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.06), inset -2px -2px 5px rgba(255,255,255,0.9);
+}
+
